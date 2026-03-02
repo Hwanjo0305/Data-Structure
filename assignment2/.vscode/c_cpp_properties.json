@@ -1,0 +1,16 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "/usr/lib/gcc/aarch64-linux-gnu/13/include",
+                "/usr/lib/gcc/aarch64-linux-gnu/13"
+            ],
+            "defines": [],
+            "configurationProvider": "ms-vscode.makefile-tools",
+            "cppStandard": "c++23"
+        }
+    ],
+    "version": 4
+}
